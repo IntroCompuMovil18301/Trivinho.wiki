@@ -25,7 +25,7 @@ Nací el 9 de junio de 1998 en Bogotá, Colombia. En mis primeros años estudie 
 
 Aqui va una foto.
 
-Nací el 14 de abril de 1999 en Bogotá, Colombia. Estudie mi primaria y bachillerato en el colegio distrital Colombia Viva. Luego de graduarme del colegio escojí la carrera de ingeniería de sistemas ya que me gustaba el mundo de la computación, o eso decía yo, ya que nunca había tenido la oportunidad de programar. Actualmente soy estudiante de la Pontificia Universidad Javeriana y me encuentro en sexto semestre. Me gustan los esports, el cine y las series de televisión. 
+Nací el 14 de abril de 1999 en Bogotá, Colombia. Estudie mi primaria y bachillerato en el colegio distrital Colombia Viva. Luego de graduarme del colegio escojí la carrera de ingeniería de sistemas ya que me gustaba el mundo de la computación, o eso decía yo, ya que nunca había tenido la oportunidad de programar. Actualmente soy estudiante de la Pontificia Universidad Javeriana y me encuentro en sexto semestre. Me gustan los esports, los videojuegos retro, el cine y las series de televisión. 
 
 ## Christian David Clavijo Marin 
 
