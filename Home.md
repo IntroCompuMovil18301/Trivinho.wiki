@@ -17,7 +17,7 @@ Inserte foto buenorra aquí
 
 ## Juan Sebastian Triana Pérez
 
-![sebastiantriana](https://user-images.githubusercontent.com/41595878/43372604-21688740-9368-11e8-86b7-139593d35ea9.png)
+![sebastiantriana](Trivinho/WikiImagenes/SebastianTriana.png)
 
 Nací el 9 de junio de 1998 en Bogotá, Colombia. En mis primeros años estudie en el prescolar mi primera formación, a la edad de 5 años ingrese al Colegio Agustiniano Norte donde estudie hasta el grado Sexto de bachillerato, en el año posterior ingrese al Colegio Agustiniano Ciudad Salitre en donde me gradué a la edad de 17 años. Con algunas dudas sobre mi futuro me presente a la Pontificia Universidad Javeriana en donde me matricule en la carrera de Ingeniería de Sistemas. En la actualidad curso sexto semestre de esta carrera y tengo aspiraciones para hacer la doble titulación en Francia. Me gusta tocar la guitarra y ver muchas series.
 
