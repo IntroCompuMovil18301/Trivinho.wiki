@@ -21,5 +21,16 @@ Inserte foto buenorra aquí
 
 Nací el 9 de junio de 1998 en Bogotá, Colombia. En mis primeros años estudie en el prescolar mi primera formación, a la edad de 5 años ingrese al Colegio Agustiniano Norte donde estudie hasta el grado Sexto de bachillerato, en el año posterior ingrese al Colegio Agustiniano Ciudad Salitre en donde me gradué a la edad de 17 años. Con algunas dudas sobre mi futuro me presente a la Pontificia Universidad Javeriana en donde me matricule en la carrera de Ingeniería de Sistemas. En la actualidad curso sexto semestre de esta carrera y tengo aspiraciones para hacer la doble titulación en Francia. Me gusta tocar la guitarra y ver muchas series.
 
+## Jhonny Alexander Parra Barrera
+
+Aqui va una foto.
+
+Nací el 14 de abril de 1999 en Bogotá, Colombia. Estudie mi primaria y bachillerato en el colegio distrital Colombia Viva. Luego de graduarme del colegio escojí la carrera de ingeniería de sistemas ya que me gustaba el mundo de la computación, o eso decía yo, ya que nunca había tenido la oportunidad de programar. Actualmente soy estudiante de la Pontificia Universidad Javeriana y me encuentro en sexto semestre. Me gustan los esports, el cine y las series de televisión. 
+
+## Christian David Clavijo Marin 
+
+![This es Clavo](https://github.com/IntroCompuMovil18301/Trivinho/blob/master/WikiImagenes/ChristianClavijo.jpg)
+
+Naci el 18 de marzo de 1999 en Bogotá, Colombia. Estudie mis primero cursos en la jardin Pequeñines, pase a primaria al colegio Gimnasio Santa Cruz, curse hasta segundo grado alli. Tercero lo curse en el ColomboAustraliano para luego parasar a cuarto al Colegio Agustiniano Ciudad Salitre hasta graduarme con 16 años. Tomando la decicion de Ingenieria de Sistemas, pensando en el desarrollo y programacion de videojuegos, entre a la Pontificia Universidad Javeriana en la cual actualmente curso sexto semestre de la carrera aspirando en realizar al menos 3 de los 5 enfasis de la carrera. Como hobbies tengo el jugar videojuegos, jugar futbol, grabar videos para subirlos a mi canal de youtube llamado El Rincon de Es Clavo; escribir, ver animes y series.
 
 
