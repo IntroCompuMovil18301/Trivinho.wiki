@@ -1,0 +1,1 @@
+![Diagrama de clases](https://github.com/IntroCompuMovil18301/Trivinho/blob/master/Documentacion/Diagrama%20de%20clases.jpeg)
