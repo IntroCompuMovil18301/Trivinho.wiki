@@ -1,7 +1,7 @@
-Diagrama casos de uso version 1
+Diagrama casos de uso versión 1
 
 ![Diagrama de casos de uso](https://github.com/IntroCompuMovil18301/Trivinho/blob/master/Documentacion/Diagrama%20de%20casos%20de%20uso.jpg)
 
-Diagrama casos de uso version 2
+Diagrama casos de uso versión 2
 
 ![Diagrama de casos de uso](https://github.com/IntroCompuMovil18301/Trivinho/blob/master/Documentacion/Diagrama%20de%20casos%20de%20uso%20v2.jpg)
